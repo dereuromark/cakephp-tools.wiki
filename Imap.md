@@ -3,7 +3,7 @@ A small example script to read mails via IMAP/POP:
 	App::uses('ImapLib', 'Tools.Lib');
 
 	$Imap = new ImapLib();
-	$Imap->set(ImapLib::S_SERVICE, 'imap'); // for IMAP instead of POP
+	$Imap->set(ImapLib::S_SERVICE, 'imap'); // For IMAP instead of POP
 	$Imap->set(ImapLib::S_NORSH, true);
 	
 	$res = $Imap->connect($account['address'], $account['password'], $account['host']);
@@ -14,6 +14,8 @@ A small example script to read mails via IMAP/POP:
 	$messages = $Imap->msgList();
 	if ($delete) {
 		$messageNumbers = Set::extract('/Msgno', $messages);
-		$res = $Imap->delete($messageNumbers, true);
+		$res = $Imap->delete($messageNumbers, true); // Omit true for soft-delete
 	}
 	$Imap->close();
+
+// $messages will contain all messages including the attachments
