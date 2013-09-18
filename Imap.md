@@ -10,7 +10,7 @@ A small example script to read mails via IMAP/POP:
 	if (!$res) {
 		throw new InternalErrorException('Error connecting: '.$account['address'].' - '.$account['host'].' ('.$account['password'].')');
 	}
-	$count = $Imap->msgCount();
+	//$count = $Imap->msgCount(); // If you just need to know how many there are
 	$messages = $Imap->msgList();
 	if ($delete) {
 		$messageNumbers = Set::extract('/Msgno', $messages);
