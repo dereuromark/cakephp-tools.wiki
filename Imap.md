@@ -1,5 +1,7 @@
 A small example script to read mails via IMAP/POP:
 
+	App::uses('ImapLib', 'Tools.Lib');
+
 	$Imap = new ImapLib();
 	$Imap->set(ImapLib::S_SERVICE, 'imap'); // for IMAP instead of POP
 	$Imap->set(ImapLib::S_NORSH, true);
