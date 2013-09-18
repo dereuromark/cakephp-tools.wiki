@@ -18,4 +18,4 @@ A small example script to read mails via IMAP/POP:
 	}
 	$Imap->close();
 
-// $messages will contain all messages including the attachments
+	// $messages will contain all messages including the attachments
