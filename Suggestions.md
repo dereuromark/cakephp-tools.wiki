@@ -62,6 +62,7 @@ class TreeComponent extends Component {
 }`
 
 Heres how you'd use it with find('all'): 
+
 `$conditions = $this->Tree->getConditions();   
 $items = $this->Model->find('all',$conditions);   
 $this->set('items', $items);`
