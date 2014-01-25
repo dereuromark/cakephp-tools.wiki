@@ -1,6 +1,8 @@
+From: anonymous
+
 Hi, sorry if this is the wrong way to communicate, I'm new to Github. I've been using the Tree helper part of this Tools plugin, gonna install the full plugin to see what it does. Anyhow, I have a suggestion: Add methods to help with selecting items related to the nested category table. I started a TreeComponent but I don't have any time at the moment so I'll  just post it here and see if you wanna add it to the tools:
 
-`
+```php
 App::uses('Component', 'Controller');
 class TreeComponent extends Component {
 
@@ -60,16 +62,19 @@ class TreeComponent extends Component {
 	}
 	
 }
-`
+```
 
 Heres how you'd use it with find('all'): 
 
-`$conditions = $this->Tree->getConditions();   
+```php
+$conditions = $this->Tree->getConditions();   
 $items = $this->Model->find('all',$conditions);   
-$this->set('items', $items);`
+$this->set('items', $items);
+```
 
 and for paginating:
-`$conditions = $this->Tree->getConditions(); 
+```php
+$conditions = $this->Tree->getConditions(); 
 		
 $this->paginate = array(
         'maxLimit' => 100,
@@ -78,5 +83,6 @@ $this->paginate = array(
 	'joins'=>$conditions['joins']
 );
 		    
-$items = $this->Paginator->paginate(); `
+$items = $this->Paginator->paginate();
+```
 
