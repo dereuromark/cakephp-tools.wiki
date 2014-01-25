@@ -10,10 +10,6 @@ Furthermore, you can use aliasing to use any of the Tools plugin helpers as if t
 ```php
 App::uses('MyController', 'Tools.Controller');
 
-/**
- * AppController
- *
- */
 class AppController extends MyController {
 
 	public $helpers = array(
@@ -27,6 +23,16 @@ class AppController extends MyController {
 		'AssetCompress.AssetCompress',
 		...
 	);
+
+}
+```
+
+Be careful NOT to set those aliased helpers in other controllers' or plugin controllers' $helpers properties then again without the verbose alias definition. This would effectively reverse the aliasing again.
+It's best to always only specify the additional helpers in extending controllers:
+```php
+class AppController extends MyController {
+
+	public $helpers = array('SomeAdditional', 'PluginName.SomeOther');
 
 }
 ```
