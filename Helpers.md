@@ -30,7 +30,7 @@ class AppController extends MyController {
 Be careful NOT to set those aliased helpers in other controllers' or plugin controllers' $helpers properties then again without the verbose alias definition. This would effectively reverse the aliasing again.
 It's best to always only specify the additional helpers in extending controllers:
 ```php
-class AppController extends MyController {
+class PostsController extends AppController {
 
 	public $helpers = array('SomeAdditional', 'PluginName.SomeOther');
 
