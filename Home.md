@@ -8,4 +8,5 @@ For others the documentation should be created in markdown here (feel free to pr
 - [Imap](https://github.com/dereuromark/tools/wiki/Imap)
 
 ### Extra
-[CakePHP Code Snippets for 2.x](https://github.com/dereuromark/tools/wiki/CakePHP2.x-Snippets)
+Some extra information
+- [CakePHP Code Snippets for 2.x](https://github.com/dereuromark/tools/wiki/CakePHP2.x-Snippets)
