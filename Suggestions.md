@@ -1,4 +1,4 @@
-From: anonymous
+From: [frogwarrior](https://github.com/frogwarrior)
 
 Hi, sorry if this is the wrong way to communicate, I'm new to Github. I've been using the Tree helper part of this Tools plugin, gonna install the full plugin to see what it does. Anyhow, I have a suggestion: Add methods to help with selecting items related to the nested category table. I started a TreeComponent but I don't have any time at the moment so I'll  just post it here and see if you wanna add it to the tools:
 
