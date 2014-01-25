@@ -1,3 +1,5 @@
+For basic installation instructions please see the [README.md](https://github.com/dereuromark/tools/blob/master/README.md).
+
 ### Documentation
 Most code has inline documentation or a `@link` or `@see` tag referencing the documentation (e.g. in my Blog).
 For details on some see [this](https://github.com/dereuromark/tools/blob/master/USAGE.md).
