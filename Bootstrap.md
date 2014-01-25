@@ -21,3 +21,17 @@ if (file_exists(CONFIGS_PRIVATE)) {
 	require_once CONFIGS_PRIVATE;
 }
 ```
+
+My configs.php usually contains all the configs including an empty string for sensitive information:
+
+```php
+$config['SomeWebservice'] = array(
+	'username' => 'foo',
+	'apiKey', ''
+);
+```
+
+The configs_private.php then contains overwrites those keys that are not supposed to be version controlled:
+```php
+Configure::write('SomeWebservice.apiKey', 'xyz');
+```
