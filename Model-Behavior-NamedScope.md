@@ -61,7 +61,7 @@ class User extends AppModel {
         'activeAdmins' => array(
             'name' => 'Active admin users',
             'find' => array(
-                'type' => 'list',
+                'type' => 'all',
                 'virtualFields' => array(
                     'fullname' => "CONCAT(User.firstname, ' ', User.lastname)"
                 ),
