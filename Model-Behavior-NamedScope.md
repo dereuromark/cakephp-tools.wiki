@@ -102,10 +102,10 @@ We can also overwrite the default options:
 <?php
 $config = array(
     'options' => array(
-        'limit' => 1, 
+        'limit' => 2, 
         'order' => array('User.created' => 'DESC'))
 );
-$newestActiveAdmin = $this->User->scopedFind('activeAdmins', $config);
+$twoNewestActiveAdmins = $this->User->scopedFind('activeAdmins', $config);
 ?>
 ```
 
