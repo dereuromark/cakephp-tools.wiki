@@ -129,6 +129,17 @@ The `options` arrays:
 Tip: See the test cases for more complex examples.
 
 ### Testing
+You should test your scopes, even if it's just something like this:
+```php
+public function testScopes() {
+    $scopes = $this->User->scopes;
+    foreach ($scopes as $key) {
+        $this->User->find('first', array('scope' => array($key)));
+    }
+}
+```
+In case there was invalid SQL, missing fields, wrong contain statements, it would be noticeable right away.
+
 If you use scopedFinds, don't forget to also unit test them (regarding valid SQL).
 This can easily be forgotten now as you don't have the find wrapper methods anymore.
 In case you are lazy, add this test case to any model test that uses custom scopedFinds:
