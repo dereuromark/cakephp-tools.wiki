@@ -77,36 +77,29 @@ class User extends AppModel {
         )
     );
 }
-?>
 ```
 The scope itself will both contain `active`, and the config about this scope key will be stored in a single place. So if you have some very complex condition around published (> a && < b && != c && ...) this will take the overhead from multiple definitions and reduce it to a single location.
 
 Let's execute it:
 
 ```php
-<?php
 $activeAdmins = $this->User->scopedFind('activeAdmins');
-?>
 ```
 
 In case we need to only get a list or the count, we can adjust the scopedFind:
 ```php
-<?php
 $activeAdminList = $this->User->scopedFind('activeAdmins', array('type' => 'list'));
 $activeAdminCount = $this->User->scopedFind('activeAdmins', array('type' => 'count'));
-?>
 ```
 
 We can also overwrite the default options:
 ```php
-<?php
 $config = array(
     'options' => array(
         'limit' => 2, 
         'order' => array('User.created' => 'DESC'))
 );
 $twoNewestActiveAdmins = $this->User->scopedFind('activeAdmins', $config);
-?>
 ```
 
 
