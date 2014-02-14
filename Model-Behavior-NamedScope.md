@@ -47,7 +47,7 @@ public function getActiveAdmins() {
 }
 ```
 Now there will maybe also be a getActiveUsers() method and maybe a few dozen more, which all
-contain the same condition - which is not really DRY and error-prone.
+contain the same condition - which is not really DRY and might be quite error-prone if the conditions have to be adjusted (easy to miss one of the many occurrences in and out of the model).
 
 So what would be a smarter way to approach this?
 Let's try to use the above scopes here - and also use the single wrapper method.
