@@ -12,6 +12,7 @@ For others the documentation should be created in markdown here (feel free to pr
 
 #### Documentation for specific classes and features
 - [Imap](https://github.com/dereuromark/tools/wiki/Imap)
+- [Model/Behavior/NamedScope](https://github.com/dereuromark/tools/wiki/Model-Behavior-NamedScope)
 
 ### Extra
 Some extra information
