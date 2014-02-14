@@ -132,6 +132,8 @@ The `options` arrays:
 - support all other find options (including contain, order, group, limit, ...)
 
 
+Tip: See the test cases for more complex examples.
+
 ### Testing
 If you use scopedFinds, don't forget to also unit test them (regarding valid SQL).
 This can easily be forgotten now as you don't have the find wrapper methods anymore.
