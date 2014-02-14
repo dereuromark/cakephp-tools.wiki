@@ -85,14 +85,14 @@ Let's execute it:
 
 ```php
 <?php
-$activeUsers = $this->User->scopedFind('activeAdmins');
+$activeAdmins = $this->User->scopedFind('activeAdmins');
 ?>
 ```
 
 In case we need to only get a list or the count, we can adjust the scopedFind:
 ```php
 <?php
-$activeAdmins = $this->User->scopedFind('activeAdmins', array('type' => 'count'));
+$activeAdminCount = $this->User->scopedFind('activeAdmins', array('type' => 'count'));
 ?>
 ```
 
