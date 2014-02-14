@@ -92,6 +92,7 @@ $activeAdmins = $this->User->scopedFind('activeAdmins');
 In case we need to only get a list or the count, we can adjust the scopedFind:
 ```php
 <?php
+$activeAdminList = $this->User->scopedFind('activeAdmins', array('type' => 'list'));
 $activeAdminCount = $this->User->scopedFind('activeAdmins', array('type' => 'count'));
 ?>
 ```
