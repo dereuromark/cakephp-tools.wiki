@@ -133,9 +133,12 @@ You should test your scopes, even if it's just something like this:
 ```php
 public function testScopes() {
     $scopes = $this->User->scopes;
-    foreach ($scopes as $key) {
-        $this->User->find('first', array('scope' => array($key)));
+    // Each on its own
+    foreach ($scopes as $scope) {
+        $this->User->find('first', array('scope' => $scope));
     }
+    // All together
+    $this->User->find('first', array('scope' => $scopes));
 }
 ```
 In case there was invalid SQL, missing fields, wrong contain statements, it would be noticeable right away.
