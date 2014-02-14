@@ -112,7 +112,7 @@ $newestActiveAdmin = $this->User->scopedFind('activeAdmins', $config);
 You can also get a list of available scoped finds:
 
 ```php
-scopedFinds = $this->User->scopedFinds();
+$scopedFinds = $this->User->scopedFinds();
 ```
 
 Scoped finds:
