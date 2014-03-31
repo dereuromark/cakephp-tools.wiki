@@ -1,0 +1,19 @@
+The Tools plugin not only contains quite a few useful tools, as one expects.
+It also provides some bugfixes and migration help regarding major version jumps that cannot be provided by the framework itself that easily. Mainly due to BC (backwards compatibility) some methods and default values as well as buggy code needs to be the way it is. Also, to provide a less painful upgrade to the next major version it might already provide some of the new functionality and with that allows moving away earlier from deprecated or less ideal ways of coding.
+
+### Bugfixes / Useful adjustments
+
+* Auto-trim on POST (to make validation working properly) when adding the Common Component.
+* Auto-aliasing for models' "order" properties when using MyModel.
+* Disable cache also works for older IE versions when using MyController.
+* Provided a less error-prone inArray() method when using Utility class.
+
+### Migration tweaks regarding the next major version (2.x => 3.x)
+
+* testAction defaults to GET now
+
+    ```php
+    App::uses('MyControllerTestCase', 'Tools.TestSuite');
+    class UsersControllerTest extends MyControllerTestCase {}
+
+* Default pagination config can be set DRY using Configure key "Paginator" when using controller's paginate() method.
