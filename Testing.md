@@ -2,7 +2,9 @@ Testing - best pratices
 
 ### Testing Controllers
 In general it is best to only use testAction() once per test.
-So my convention is to use "test" + "ActionName" + "method (if not default one)"
+My convention for the test method name is to use 
+
+    "test" + "ActionName" + "method (if not default one)"
 
 ```php
 /**
