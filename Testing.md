@@ -1,4 +1,4 @@
-Testing - best pratices
+Testing - best pratices with Cake2.x and PHPUnit3.7
 
 ### Testing Controllers
 In general it is best to only use testAction() once per test.
