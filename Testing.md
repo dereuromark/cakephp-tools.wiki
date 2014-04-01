@@ -73,6 +73,17 @@ Otherwise it would always try to look for the model/fixture in your app dir, whi
 cake test app AllController --stderr
 ```
 
+When testing controllers that need authentication (like admin actions), you can either mock the Auth component or simply write to the session to log in a specific user/role in setUp() or before using testAction():
+```php
+CakeSession::write('Auth.User', array(
+	'username' => 'foo',
+	'role_id' => $roleId,
+	'id' => 1,
+));
+```
+Don't forget to `CakeSession::delete('Auth.User');` afterwards to avoid it affecting other tests.
+It is also a good practice then to use this to clear the session prior to any test using setUp().
+
 ### Testing Shells
 TODO
 
