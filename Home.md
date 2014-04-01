@@ -7,6 +7,7 @@ For details on some see [this](https://github.com/dereuromark/tools/blob/master/
 For others the documentation should be created in markdown here (feel free to provide me with missing docs).
 
 #### Generic documentation
+- [Overview of included fixes and migration tweaks](https://github.com/dereuromark/tools/wiki/Included-fixes-and-migration-tweaks)
 - [Bootstrap](https://github.com/dereuromark/tools/wiki/Bootstrap)
 - [Helpers](https://github.com/dereuromark/tools/wiki/Helpers)
 
