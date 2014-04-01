@@ -4,7 +4,7 @@ Testing - best pratices
 In general it is best to only use testAction() once per test.
 So my convention is to use "test" + "ActionName" + "method (if not default one)"
 
-```phh
+```php
 /**
  * testAdminAdd()
  *
