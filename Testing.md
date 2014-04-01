@@ -4,7 +4,7 @@ Testing - best pratices with Cake2.x and PHPUnit3.7
 In general it is best to only use testAction() once per test.
 My convention for the test method name is to use 
 
-    "test" + "ActionName" + "method (if not default one)" + "optionally other pieces"
+    "test" + "action name including prefix" + "method (if not default one)" + "optionally other pieces"
 
 ```php
 /**
