@@ -6,6 +6,7 @@ My convention for the test method name is to use
 
     "test" + "action name including prefix" + "method (if not default one)" + "optionally other pieces"
 
+The following tests - using the Tools plugin MyControllerTestCase class - will per default use GET method unless specified otherwise:
 ```php
 /**
  * testAdminAdd()
