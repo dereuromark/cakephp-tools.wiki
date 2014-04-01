@@ -49,7 +49,7 @@ public function testAdminAddPost() {
 Note how I use dynamic URLs here to avoid routing changes affect all controller tests.
 So these tests effectively test the same URL as the frontend.
 
-So basic tests should be made for
+So if the following actions are available in a controller, basic tests should probably be added for
 
 * index (GET)
 * view (GET)
