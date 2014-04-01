@@ -4,9 +4,12 @@ It also provides some bugfixes and migration help regarding major version jumps 
 ### Bugfixes / Useful adjustments
 
 * Auto-trim on POST (to make validation working properly) when adding the Common Component.
+* `public $recursive = -1;` and Containable for all models when using MyModel.
 * Auto-aliasing for models' "order" properties when using MyModel.
 * Disable cache also works for older IE versions when using MyController.
 * Provided a less error-prone inArray() method when using Utility class.
+* `trigger_error('AppModel instance! Expected: ' . $this->name);` warning if plugin models are used/included incorrectly when using MyModel.
+* Fix for non atomic queries (MyISAM  etc) and saveAll to still return just the boolean result when using MyModel.
 
 ### Migration tweaks regarding the next major version (2.x => 3.x)
 
