@@ -10,10 +10,21 @@ It also provides some bugfixes and migration help regarding major version jumps 
 
 ### Migration tweaks regarding the next major version (2.x => 3.x)
 
-* testAction defaults to GET now
+* testAction defaults to GET now:
 
     ```php
     App::uses('MyControllerTestCase', 'Tools.TestSuite');
     class UsersControllerTest extends MyControllerTestCase {}
+
+* MyModel::get() replaces any Model::read() call and is as close to the 3.x method as possible (which will also be Table::get():
+
+    ```php
+    // My 2.x get()
+    public function get($primaryKey, array $options = array()) {}
+
+    // And in 3.x then
+    public function get($primaryKey, $options = []) {
+    ```
+  This will make upgrading those method calls easy. And read() should not be used anyway.
 
 * Default pagination config can be set DRY using Configure key "Paginator" when using controller's paginate() method.
