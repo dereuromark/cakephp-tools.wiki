@@ -9,6 +9,7 @@ For others the documentation should be created in markdown here (feel free to pr
 #### Generic documentation
 - [Overview of included fixes and migration tweaks](https://github.com/dereuromark/tools/wiki/Included-fixes-and-migration-tweaks)
 - [Bootstrap](https://github.com/dereuromark/tools/wiki/Bootstrap)
+- [Testing](https://github.com/dereuromark/tools/wiki/Testing)
 - [Helpers](https://github.com/dereuromark/tools/wiki/Helpers)
 
 #### Documentation for specific classes and features
