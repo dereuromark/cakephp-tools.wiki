@@ -66,7 +66,8 @@ public $uses = array('Tools.TinyUrl');
 ```
 Otherwise it would always try to look for the model/fixture in your app dir, which will eventually always fail.
 
-**Note**: Do not forget to use `--stderr` when testing in CLI. Otherwise all tests that use the session (and which work fine in webtest runner) will fail:
+**Note**: Do not forget to use `--stderr` when testing in CLI. Otherwise all tests that use the session (and which work fine in webtest runner) will fail.
+
 ### Testing Shells
 TODO
 
