@@ -26,6 +26,8 @@ It also provides some bugfixes and migration help regarding major version jumps 
 		'log' => true
 	));
 
+* 
+
 ### Migration tweaks regarding the next major version (2.x => 3.x)
 
 * testAction defaults to GET now:
@@ -46,3 +48,5 @@ It also provides some bugfixes and migration help regarding major version jumps 
   This will make upgrading those method calls easy. And read() should not be used anyway.
 
 * Default pagination config can be set DRY using Configure key "Paginator" when using controller's paginate() method.
+
+* Get a warning if you forgot to remove/upgrade any named params to query strings when using the CommonComponent and enabling Configure key `'App.warnAboutNamedParams'`.
