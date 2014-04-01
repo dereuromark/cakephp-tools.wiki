@@ -3,7 +3,7 @@ It also provides some bugfixes and migration help regarding major version jumps 
 
 ### Bugfixes / Useful adjustments
 
-* Auto-trim on POST (to make validation working properly) when adding the Common Component.
+* Auto-trim on POST (to make "notEmpty" validation work properly) when adding the Common Component.
 * `public $recursive = -1;` and Containable for all models when using MyModel.
 * Auto-aliasing for models' "order" properties when using MyModel.
 * Disable cache also works for older IE versions when using MyController.
