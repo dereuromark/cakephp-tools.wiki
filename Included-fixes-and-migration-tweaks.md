@@ -10,6 +10,21 @@ It also provides some bugfixes and migration help regarding major version jumps 
 * Provided a less error-prone inArray() method when using Utility class.
 * `trigger_error('AppModel instance! Expected: ' . $this->name);` warning if plugin models are used/included incorrectly when using MyModel.
 * Fix for non atomic queries (MyISAM  etc) and saveAll to still return just the boolean result when using MyModel.
+* Don't log 404s and other "non-errors" to the errors log:
+
+	```php
+	// core.php
+	App::uses('MyErrorHandler', 'Tools.Error');
+	Configure::write('Error', array(
+		'handler' => 'MyErrorHandler::handleError',
+		'level' => E_ALL & ~E_DEPRECATED,
+		'trace' => true
+	));
+	Configure::write('Exception', array(
+		'handler' => 'MyErrorHandler::handleException',
+		'renderer' => 'Tools.MyExceptionRenderer',
+		'log' => true
+	));
 
 ### Migration tweaks regarding the next major version (2.x => 3.x)
 
