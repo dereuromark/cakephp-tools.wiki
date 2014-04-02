@@ -47,6 +47,9 @@ It also provides some bugfixes and migration help regarding major version jumps 
     ```
   This will make upgrading those method calls easy. And read() should not be used anyway.
 
-* Default pagination config can be set DRY using Configure key "Paginator" when using controller's paginate() method.
+* Default pagination config can be set DRY using Configure key "Paginator" when using controller's paginate() method. But you can also just have this in your AppController's beforeFilter() method:
+
+    ```php
+    $this->paginate['paramType'] = 'querystring';
 
 * Get a warning if you forgot to remove/upgrade any named params to query strings when using the CommonComponent and enabling Configure key `'App.warnAboutNamedParams'`. More infos [here](http://www.dereuromark.de/2013/05/04/passed-named-or-query-string-params/).
