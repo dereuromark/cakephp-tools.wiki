@@ -6,9 +6,6 @@ If you really need a "multi role" setup where users can have multiple roles at o
 The following expects that you have read and understood the [TinyAuth blog post](www.dereuromark.de/2011/12/18/tinyauth-the-fastest-and-easiest-authorization-for-cake2/).
 
 ### Single role
-See [cakefest.dereuromark.de](http://cakefest.dereuromark.de/) and the github code for a live example.
-Don't forget to check the test case for Tiny
-
 If you don't even want to maintain a Role model and roles table, something like this suffices:
 ```php
 $config['Role'] = array(
@@ -28,10 +25,11 @@ The session data of a logged in user then needs to look something like this:
 ]
 ```
 
-### Multi role
-I don't have an open source example for this, so I just copy out details from an existing app.
+See [cakefest.dereuromark.de](http://cakefest.dereuromark.de/) and the github code for a live example.
+Also don't forget to check the test cases for Tiny. The reveal a lot of insight.
 
-So you basically have a User and a Role model, and a pivot table roles_users with (role_id, user_id).
+### Multi role
+You will basically have a User and a Role model, and a pivot table roles_users with (role_id, user_id).
 
 For your AppController setup, you want to contain the HABTM Role:
 ```php
@@ -72,3 +70,5 @@ Of course, you can also use your own AuthComponent / login hook where you simply
 ]
 ```
 That would be accepted from TinyAuth, as well.
+
+I don't have an open source example for this, so I just copied out details from an existing app.
