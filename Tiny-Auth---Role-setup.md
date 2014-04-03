@@ -1,0 +1,62 @@
+Basically, the CakePHP default is User belongsTo Role (1:N).
+This "single role" setup works for most of the apps.
+If you really need a "multi role" setup where users can have multiple roles at once, you need an extra pivot table (users_roles per convention) that contains the role information per user. The User model doesn't need a role_id field then. In both cases the Role model just contains information about a role, nothing else.
+
+The following expects that you have read and understood the [TinyAuth blog post](www.dereuromark.de/2011/12/18/tinyauth-the-fastest-and-easiest-authorization-for-cake2/).
+
+### Single role
+See [cakefest.dereuromark.de](http://cakefest.dereuromark.de/) and the github code for a live example.
+Don't forget to check the test case for Tiny
+
+If you don't even want to maintain a Role model and roles table, something like this suffices:
+```php
+$config['Role'] = array(
+	'admin' => '1',
+	'user' => '2',
+);
+```
+
+### Multi role
+I don't have an open source example for this, so I just copy out details from an existing app.
+
+So you basically have a User and a Role model, and a pivot table roles_users with (role_id, user_id).
+
+For your AppController setup, you want to contain the HABTM Role:
+```php
+'authenticate' => [
+    'Form' => [
+        'contain' => ['Role']
+    ]
+],
+```
+
+As you can see from the [test cases for Tiny](https://github.com/dereuromark/tools/blob/master/Test/Case/Controller/Component/Auth/TinyAuthorizeTest.php), upon login the Session should look like this:
+```
+'Auth' => [
+    'User' => [
+        'id' => '1'
+        'Role' => [
+            [
+                'id' => '1', 
+                'RoleUser' => []
+            ], 
+            [
+                'id' => '3', 
+                'RoleUser' => []
+            ]
+        ]
+    ]
+]
+```
+This is the default structure when working with basic HABTM relations.
+
+Of course, you can also use your own AuthComponent / login hook where you simply add all the user's role as flat list:
+```
+'Auth' => [
+    'User' => [
+        'id' => '1'
+        'Role' => ['1', '3']
+    ]
+]
+```
+That would be accepted from TinyAuth, as well.
