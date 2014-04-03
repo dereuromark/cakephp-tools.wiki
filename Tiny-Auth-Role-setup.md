@@ -16,7 +16,7 @@ $config['Role'] = array(
 ```
 
 The session data of a logged in user then needs to look something like this:
-```
+```php
 'Auth' => [
     'User' => [
         'id' => '1'
@@ -37,11 +37,11 @@ For your AppController setup, you want to contain the HABTM Role:
     'Form' => [
         'contain' => ['Role']
     ]
-],
+]
 ```
 
 As you can see from the [test cases for Tiny](https://github.com/dereuromark/tools/blob/master/Test/Case/Controller/Component/Auth/TinyAuthorizeTest.php), upon login the Session should look like this:
-```
+```php
 'Auth' => [
     'User' => [
         'id' => '1'
@@ -61,7 +61,7 @@ As you can see from the [test cases for Tiny](https://github.com/dereuromark/too
 This is the default structure when working with basic HABTM relations.
 
 Of course, you can also use your own AuthComponent / login hook where you simply add all the user's role as flat list:
-```
+```php
 'Auth' => [
     'User' => [
         'id' => '1'
