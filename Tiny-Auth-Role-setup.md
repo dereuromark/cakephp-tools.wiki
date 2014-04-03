@@ -88,9 +88,11 @@ if (Auth::hasRole(Configure::read('moderator'))) {
 If you are using configure instead of a Role model, this is even easier as you can replace the magic numbers from above with constants.
 
 So in your bootstrap you define the roles as this:
+```php
 define('ROLE_ADMIN', 1);
 define('ROLE_MODERATOR', 2);
 define('ROLE_USER', 3);
+```
 
 In your config they now look like this:
 ```php
