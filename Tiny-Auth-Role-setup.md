@@ -75,8 +75,10 @@ I don't have an open source example for this, so I just copied out details from 
 
 
 ### A note about role access inside code/templates
-If you are using a Role model + toles table you should have a slug field in there so you can identify the user's role(s) in the code.
-These can then either be hardcoded in the config, or added to it at runtime (once, ideally cached).
+Basic role based access to actions is nice. But sometimes you also need role based decisions inside controller actions or the view templates, helpers or elements.
+
+If you are using a Role model + roles table you should have a slug field in there so you can identify the user's role(s) in the code.
+These can then either be hard-coded in the config, or added to it at runtime (once, ideally cached).
 
 So in your code and using Auth class as described in the blog post, you can use them anywhere like this:
 ```php
