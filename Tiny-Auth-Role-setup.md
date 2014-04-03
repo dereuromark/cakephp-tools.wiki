@@ -12,7 +12,8 @@ If you don't even want to maintain a Role model and roles table, something like 
 ```php
 $config['Role'] = array(
 	'admin' => '1',
-	'user' => '2',
+	'moderator' => '2',
+	'user' => '3',
 );
 ```
 
