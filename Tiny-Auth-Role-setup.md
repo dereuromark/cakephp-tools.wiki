@@ -24,6 +24,7 @@ The session data of a logged in user then needs to look something like this:
     ]
 ]
 ```
+This is pretty much CakePHP standard for a simple belongsTo relation from User to Role (the Role model data itself is not necessary here, as "role_id" contains all we need.
 
 See [cakefest.dereuromark.de](http://cakefest.dereuromark.de/) and the github code for a live example.
 Also don't forget to check the test cases for Tiny. The reveal a lot of insight.
