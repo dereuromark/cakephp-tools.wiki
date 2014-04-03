@@ -1,5 +1,6 @@
 Basically, the CakePHP default is User belongsTo Role (1:N).
 This "single role" setup works for most of the apps.
+
 If you really need a "multi role" setup where users can have multiple roles at once, you need an extra pivot table (users_roles per convention) that contains the role information per user. The User model doesn't need a role_id field then. In both cases the Role model just contains information about a role, nothing else.
 
 The following expects that you have read and understood the [TinyAuth blog post](www.dereuromark.de/2011/12/18/tinyauth-the-fastest-and-easiest-authorization-for-cake2/).
