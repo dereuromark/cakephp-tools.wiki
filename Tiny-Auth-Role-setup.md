@@ -17,6 +17,16 @@ $config['Role'] = array(
 );
 ```
 
+The session data of a logged in user then needs to look something like this:
+```
+'Auth' => [
+    'User' => [
+        'id' => '1'
+        'role_id' => '3'
+    ]
+]
+```
+
 ### Multi role
 I don't have an open source example for this, so I just copy out details from an existing app.
 
