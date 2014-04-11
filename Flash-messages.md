@@ -15,3 +15,6 @@ Use this instead of the default code in your layout ctps:
 
 And don't forget to style your flash messages, e.g.:
 [cakephp-sandbox/blob/master/webroot/css/flash_messages.css](https://github.com/dereuromark/cakephp-sandbox/blob/master/webroot/css/flash_messages.css)
+
+### Demo
+[sandbox/examples/messages](http://sandbox.dereuromark.de/sandbox/examples/messages)
