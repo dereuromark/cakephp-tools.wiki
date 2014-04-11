@@ -1,5 +1,9 @@
 Using the Common component's flashMessage() you can have colorful (success, warning, error, ...) flash messages. They also can stack up (multiple messages per type). This way no message is lost when redirecting twice etc.
 
+### Demo
+[sandbox/examples/messages](http://sandbox.dereuromark.de/sandbox/examples/messages)
+
+### Flash messages
 ```php
 $this->Common->flashMessage('Yeah', 'success');
 $this->Common->flashMessage('Yeah again!', 'success');
@@ -16,5 +20,11 @@ Use this instead of the default code in your layout ctps:
 And don't forget to style your flash messages, e.g.:
 [cakephp-sandbox/blob/master/webroot/css/flash_messages.css](https://github.com/dereuromark/cakephp-sandbox/blob/master/webroot/css/flash_messages.css)
 
-### Demo
-[sandbox/examples/messages](http://sandbox.dereuromark.de/sandbox/examples/messages)
+### Transient flash messages
+You can also put flash messages on top that are not stored in session but Configure (for this request only).
+This can be useful if you don't intend to redirect and don't want them to show up if that happens.
+```php
+$this->Common->transientFlashMessage('A Success message', 'success');
+// etc
+```
+You can also add those in the view layer if needed (prior to the output, of course)
