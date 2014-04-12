@@ -86,7 +86,27 @@ Don't forget to `CakeSession::delete('Auth.User');` afterwards to avoid it affec
 It is also a good practice then to use this to clear the session prior to any test using setUp().
 
 ### Testing Shells
-TODO
+In 2.x you would need to mock all three Console classes (Output, In, Out).
+I use TestConsoleOutput for the first, though, so I need to only mock the other two.
+
+```php
+class PwdShellTest extends MyCakeTestCase {
+
+	public $PwdShell;
+
+	public function setUp() {
+		parent::setUp();
+
+		$output = new TestConsoleOutput();
+		$error = $this->getMock('ConsoleOutput', array(), array(), '', false);
+		$input = $this->getMock('ConsoleInput', array(), array(), '', false);
+
+		$this->PwdShell = new PwdShell($output, $error, $input);
+	}
+
+}
+```
+Example: [PwdShellTest.php](https://github.com/dereuromark/tools/blob/master/Test/Case/Console/Command/PwdShellTest.php)
 
 ### Testing Models
 Make sure you are using `ClassRegistry::init()` to init your models. This way they will automatically have the fixtures and db test config included.
