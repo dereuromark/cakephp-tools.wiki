@@ -2,10 +2,11 @@ My application bootstrap usually looks like this:
 
 ```php
 // Load plugins
-CakePlugin::loadAll();
-
-// Import Tools bootstrap
-App::import('Lib', 'Tools.Bootstrap/MyBootstrap');
+CakePlugin::loadAll(array(
+		'Tools' => array('bootstrap' => true
+));
+// OR if load() is used:
+// CakePlugin::load('Tools', array('bootstrap' => true));
 
 // Optionally, when using Auth
 App::uses('Auth', 'Tools.Lib');
