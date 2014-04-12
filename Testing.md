@@ -8,11 +8,6 @@ My convention for the test method name is to use
 
 The following tests - using the Tools plugin MyControllerTestCase class - will per default use GET method unless specified otherwise:
 ```php
-/**
- * testAdminAdd()
- *
- * @return void
- */
 public function testAdminAdd() {
 	$url = Router::url(array('admin' => true, 'controller' => 'users', 'action' => 'add'));
 	$options = array(
@@ -22,11 +17,6 @@ public function testAdminAdd() {
 	$this->assertNotEmpty($result);
 }
 
-/**
- * testAdminAddPost()
- *
- * @return void
- */
 public function testAdminAddPost() {
 	$url = Router::url(array('admin' => true, 'controller' => 'users', 'action' => 'add'));
 	$options = array(
@@ -45,6 +35,7 @@ public function testAdminAddPost() {
 	$this->assertTextContains($url, $this->headers['Location']);
 }
 ```
+Example: [TinyUrlsControllerTest.php](https://github.com/dereuromark/tools/blob/master/Test/Case/Controller/TinyUrlsControllerTest.php)
 
 Note how I use dynamic URLs here to avoid routing changes affect all controller tests.
 So these tests effectively test the same URL as the frontend.
