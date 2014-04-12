@@ -87,7 +87,7 @@ It is also a good practice then to use this to clear the session prior to any te
 
 ### Testing Shells
 In 2.x you would need to mock all three Console classes (Output, In, Out).
-I use TestConsoleOutput for the first, though, so I need to only mock the other two.
+I use [TestConsoleOutput](https://github.com/dereuromark/tools/blob/master/TestSuite/TestConsoleOutput.php) for the first, though, so I need to only mock the other two.
 
 ```php
 class PwdShellTest extends MyCakeTestCase {
@@ -107,6 +107,14 @@ class PwdShellTest extends MyCakeTestCase {
 }
 ```
 Example: [PwdShellTest.php](https://github.com/dereuromark/tools/blob/master/Test/Case/Console/Command/PwdShellTest.php)
+
+The TestConsoleOutput.php can be used to capture, output and assert the stdout content:
+```php
+// as array pieces
+$output = $this->PwdShell->stdout->output;
+// as string
+$output = $this->PwdShell->stdout->output();
+```
 
 ### Testing Models
 Make sure you are using `ClassRegistry::init()` to init your models. This way they will automatically have the fixtures and db test config included.
