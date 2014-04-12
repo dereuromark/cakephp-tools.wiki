@@ -34,6 +34,7 @@ You can also add those in the view layer if needed (prior to the output, of cour
 ```php
 // Using Common helper
 $this->Common->addFlashMessage('A Success message', 'success');
+```
 
 ### Output in a specific order or only specific types
 You can filter the output, both in order and types:
