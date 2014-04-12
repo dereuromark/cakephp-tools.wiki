@@ -53,3 +53,5 @@ It also provides some bugfixes and migration help regarding major version jumps 
     $this->paginate['paramType'] = 'querystring';
 
 * Get a warning if you forgot to remove/upgrade any named params to query strings when using the CommonComponent and enabling Configure key `'App.warnAboutNamedParams'`. More infos [here](http://www.dereuromark.de/2013/05/04/passed-named-or-query-string-params/).
+
+Also don't forget to have a peak into the [Upgrade plugin Wiki](https://github.com/dereuromark/upgrade/wiki).
