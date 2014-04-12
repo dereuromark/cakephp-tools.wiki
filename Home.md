@@ -9,9 +9,9 @@ For others the documentation should be created in markdown here (feel free to pr
 #### Generic documentation
 - [Overview of included fixes and migration tweaks](https://github.com/dereuromark/tools/wiki/Included-fixes-and-migration-tweaks)
 - [Bootstrap](https://github.com/dereuromark/tools/wiki/Bootstrap)
-- [Testing](https://github.com/dereuromark/tools/wiki/Testing)
 - [Helpers](https://github.com/dereuromark/tools/wiki/Helpers)
 - [Ajax](www.dereuromark.de/2014/01/09/ajax-and-cakephp/)
+- [Testing](https://github.com/dereuromark/tools/wiki/Testing)
 
 #### Documentation for specific classes and features
 - [Flash messages](https://github.com/dereuromark/tools/wiki/Flash-messages)
