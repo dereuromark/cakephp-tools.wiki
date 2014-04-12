@@ -109,12 +109,14 @@ class LoremHelperTest extends CakeTestCase {
 }
 ```
 This is necessary when the helper needs any View attributes.
+
+Example: [LoremHelperTest.php](https://github.com/dereuromark/tools/blob/master/Test/Case/View/Helper/LoremHelperTest.php)
+
 In some cases it might also be necessary to pass a Controller or even a request object:
 ```php
 $this->SomeHelper = new SomeHelper(new View(new Controller(new CakeRequest(null, false))));
 ```		
 
-E.g. [LoremHelperTest.php](https://github.com/dereuromark/tools/blob/master/Test/Case/View/Helper/LoremHelperTest.php)
 
 ### Test Coverage
 If you want to generate a HTML overview of all your locale test coverage:
