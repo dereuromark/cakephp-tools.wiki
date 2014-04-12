@@ -1,5 +1,6 @@
 Testing - best pratices with Cake2.x and PHPUnit3.7
 
+
 ### Testing Controllers
 In general it is best to only use testAction() once per test.
 My convention for the test method name is to use 
@@ -76,6 +77,7 @@ CakeSession::write('Auth.User', array(
 Don't forget to `CakeSession::delete('Auth.User');` afterwards to avoid it affecting other tests.
 It is also a good practice then to use this to clear the session prior to any test using setUp().
 
+
 ### Testing Shells
 In 2.x you would need to mock all three Console classes (Output, In, Out).
 I use [TestConsoleOutput](https://github.com/dereuromark/tools/blob/master/TestSuite/TestConsoleOutput.php) for the first, though, so I need to only mock the other two.
@@ -109,6 +111,9 @@ $output = $this->PwdShell->stdout->output();
 
 ### Testing Models
 Make sure you are using `ClassRegistry::init()` to init your models. This way they will automatically have the fixtures and db test config included.
+
+Example: [QloginTest.php](https://github.com/dereuromark/tools/blob/master/Test/Case/Model/QloginTest.php)
+
 
 ### Testing Helpers
 Make sure you include a View:
