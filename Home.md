@@ -13,6 +13,7 @@ For others the documentation should be created in markdown here (feel free to pr
 - [Helpers](https://github.com/dereuromark/tools/wiki/Helpers)
 
 #### Documentation for specific classes and features
+- [Flash messages](https://github.com/dereuromark/tools/wiki/Flash-messages)
 - [Tiny Auth role setup](https://github.com/dereuromark/tools/wiki/Tiny-Auth-Role-setup)
 - [Imap](https://github.com/dereuromark/tools/wiki/Imap)
 - [Model/Behavior/NamedScope](https://github.com/dereuromark/tools/wiki/Model-Behavior-NamedScope)
