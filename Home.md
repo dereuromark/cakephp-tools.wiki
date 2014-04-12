@@ -11,12 +11,14 @@ For others the documentation should be created in markdown here (feel free to pr
 - [Bootstrap](https://github.com/dereuromark/tools/wiki/Bootstrap)
 - [Testing](https://github.com/dereuromark/tools/wiki/Testing)
 - [Helpers](https://github.com/dereuromark/tools/wiki/Helpers)
+- [Ajax](www.dereuromark.de/2014/01/09/ajax-and-cakephp/)
 
 #### Documentation for specific classes and features
 - [Flash messages](https://github.com/dereuromark/tools/wiki/Flash-messages)
 - [Tiny Auth role setup](https://github.com/dereuromark/tools/wiki/Tiny-Auth-Role-setup)
 - [Imap](https://github.com/dereuromark/tools/wiki/Imap)
 - [Model/Behavior/NamedScope](https://github.com/dereuromark/tools/wiki/Model-Behavior-NamedScope)
+- [View/RssView](http://www.dereuromark.de/2013/10/03/rss-feeds-in-cakephp/)
 
 ### Extra
 Some extra information
