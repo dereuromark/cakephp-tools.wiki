@@ -89,11 +89,32 @@ It is also a good practice then to use this to clear the session prior to any te
 TODO
 
 ### Testing Models
-TODO
+Make sure you are using `ClassRegistry::init()` to init your models. This way they will automatically have the fixtures and db test config included.
 
 ### Testing Helpers
-TODO
+Make sure you include a View:
+```php
+App::uses('View', 'View');
 
+class LoremHelperTest extends CakeTestCase {
+
+	public $Lorem;
+
+	public function setUp() {
+		parent::setUp();
+
+		$this->Lorem = new LoremHelper(new View(null));
+	}
+
+}
+```
+This is necessary when the helper needs any View attributes.
+In some cases it might also be necessary to pass a Controller or even a request object:
+```php
+$this->SomeHelper = new SomeHelper(new View(new Controller(new CakeRequest(null, false))));
+```		
+
+E.g. [LoremHelperTest.php](https://github.com/dereuromark/tools/blob/master/Test/Case/View/Helper/LoremHelperTest.php)
 
 ### Test Coverage
 If you want to generate a HTML overview of all your locale test coverage:
