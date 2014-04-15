@@ -1,5 +1,26 @@
 Useful snippets for CakePHP 2.x
 
+### Routing pages to root level `/my-page-slug` and I18n
+```php
+// Before:
+//Router::connect('/pages/*', array('controller' => 'pages', 'action' => 'display'));
+
+// After:
+$pageRoutes = array(
+	'imprint' => 'impressum'
+);
+$path = APP . 'View' . DS . 'Pages' . DS;
+$Iterator = new DirectoryIterator($path);
+foreach ($Iterator as $page) {
+	if ($page->isDot()) {
+		continue;
+	}
+	$page = substr($page, 0, -4);
+	$routedPage = isset($pageRoutes[$page]) ? $pageRoutes[$page] : $page;
+	Router::connect('/' . $routedPage, array('controller' => 'pages', 'action' => 'display', $page));
+}
+```
+
 ### Model/Behavior afterFind()
 
 	/**
