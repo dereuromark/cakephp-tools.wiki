@@ -1,6 +1,7 @@
 Useful snippets for CakePHP 2.x
 
 ### Routing pages to root level `/my-page-slug` and I18n
+Assuming you are using the default 2.x PagesController
 ```php
 // Before:
 //Router::connect('/pages/*', array('controller' => 'pages', 'action' => 'display'));
@@ -22,6 +23,7 @@ foreach ($Iterator as $page) {
 ```
 
 ### Model/Behavior afterFind()
+afterFind can historically receive data in different ways. This is annoying to work with
 
 	/**
 	 * Unify array structure to make afterFind code easier to write and maintain.
