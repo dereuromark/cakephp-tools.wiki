@@ -1,7 +1,7 @@
 Useful snippets for CakePHP 2.x
 
 ### Routing pages to root level `/my-page-slug` and I18n
-Assuming you are using the default 2.x PagesController
+Assuming you are using the default 2.x PagesController - in `Config/routes.php`:
 ```php
 // Before:
 //Router::connect('/pages/*', array('controller' => 'pages', 'action' => 'display'));
