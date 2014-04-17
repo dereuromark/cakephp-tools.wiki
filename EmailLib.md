@@ -60,7 +60,7 @@ Configure::write('Email.Smtp.username', 'live@example.de');
 Configure::write('Email.Smtp.password', 'somepwd');
 // Same for port, timeout, tls, ...
 ```
-This is mainly for the Transport class being used.
+This is mainly to being able to more dynamically adjust the Transport class and its settings at runtime.
 
 For the actual EmailLib you will need some Configure keys, as well:
 ```php
