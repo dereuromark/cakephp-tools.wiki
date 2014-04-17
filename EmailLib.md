@@ -58,7 +58,7 @@ Let's say for live we need a different SMTP setting then for stage.
 Configure::write('Mail.smtpHost', 'example.de');
 Configure::write('Mail.smtpUsername', 'live@example.de');
 Configure::write('Mail.smtpPassword', 'somepwd');
-// Same for port, tls, ...
+// Same for smtpPort, smtpTimeout, smtpTls
 ```
 This is mainly for the Transport class being used.
 
