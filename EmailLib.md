@@ -52,13 +52,13 @@ Configure::write('Email.Pwd.default', 'mypwd');
 ```
 `default` maps to the attribute `public $default` here.
 
-If want to use some special SMTP setting, overwrite them all in your private config.
+If want to use some special "transport type" based setting, overwrite them all in your private config.
 Let's say for live we need a different SMTP setting then for stage.
 ```php
-Configure::write('Mail.smtpHost', 'example.de');
-Configure::write('Mail.smtpUsername', 'live@example.de');
-Configure::write('Mail.smtpPassword', 'somepwd');
-// Same for smtpPort, smtpTimeout, smtpTls
+Configure::write('Email.Smtp.host', 'example.de');
+Configure::write('Email.Smtp.username', 'live@example.de');
+Configure::write('Email.Smtp.password', 'somepwd');
+// Same for port, timeout, tls, ...
 ```
 This is mainly for the Transport class being used.
 
