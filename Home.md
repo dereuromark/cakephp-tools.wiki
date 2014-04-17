@@ -16,6 +16,7 @@ For others the documentation should be created in markdown here (feel free to pr
 #### Documentation for specific classes and features
 - [Flash messages](https://github.com/dereuromark/tools/wiki/Flash-messages)
 - [Tiny Auth role setup](https://github.com/dereuromark/tools/wiki/Tiny-Auth-Role-setup)
+- [EmailLib](https://github.com/dereuromark/tools/wiki/EmailLib)
 - [Imap](https://github.com/dereuromark/tools/wiki/Imap)
 - [Model/Behavior/NamedScope](https://github.com/dereuromark/tools/wiki/Model-Behavior-NamedScope)
 - [View/RssView](http://www.dereuromark.de/2013/10/03/rss-feeds-in-cakephp/)
