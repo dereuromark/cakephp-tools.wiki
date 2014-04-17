@@ -91,6 +91,7 @@ App::uses('EmailLib', 'Tools.Lib');
 $this->Email = new EmailLib();
 $this->Email->to($user['User']['email'], $user['User']['username']);
 $this->Email->subject($subject);
+$this->Email->template($template, $layout);
 $this->Email->viewVars(compact('someVariable'));
 if (!$this->Email->send()) {
 	return false;
