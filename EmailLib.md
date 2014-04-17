@@ -77,4 +77,6 @@ Configure::write('Config.noReplyName', 'dereuromark');
 Configure::write('Config.noReplyEmail', 'no-reply@example.de');
 
 ```
+Note that the name is optional whereas the email is necessary (for system and admin anyway).
+
 For `EmailLib::systemEmail()` messages "systemEmail" will sent to "adminEmail". For all others "systemEmail" will send to the actual addresses if debug mode is off - and `Configure::write('Email.live')` is true.
