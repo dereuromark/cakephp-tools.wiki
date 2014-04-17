@@ -85,4 +85,10 @@ For `EmailLib::systemEmail()` messages "systemEmail" will sent to "adminEmail". 
 ### Tip: Sending mails in other's names
 If you plan on sending mails from user x (email xx) to user y (email yy) and you don't "own" the domain of email xx you will usually not be able to send it properly (it will easily be spam-flagged as you as the owner cannot be authenticated - a faked sender address is among the #1 signs for spam).
 
-If you are not able to use this user's SMTP data (for security reasons of course), you should send it from your "from" address (but set his username as from name) and set the user's email in the "reply to" part. This way, the email gets delivered for sure. When the user clicks on reply it will not reply to you then, though, but to the actual user x - mission accomplished.
+If you are not able to use this user's SMTP data (for security reasons of course), you should send it from your "from" address and set the user's email in the "reply to" part. This way, the email gets delivered for sure. When the user clicks on reply it will not reply to you then, though, but to the actual user x - mission accomplished.
+```php
+$this->Email->from(Configure::read('Config.noReplyEmail'), Configure::read('Config.noReplyName'));
+$this->Email->replyTo($userX['User']['email'], $userX['User']['username']);		
+$this->Email->to($userY['User']['email'], $userY['User']['username']);	
+```	
+Instead of the noReplyName you can probably also use his username `$userX['User']['username']`.
