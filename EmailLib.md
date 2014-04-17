@@ -89,7 +89,7 @@ App::uses('EmailLib', 'Tools.Lib');
 
 // In your action / model method / shell command etc
 $this->Email = new EmailLib();
-$this->Email->to($user['User']['email'], $user['User']['email']);
+$this->Email->to($user['User']['email'], $user['User']['username']);
 $this->Email->subject($subject);
 $this->Email->viewVars(compact('someVariable'));
 if (!$this->Email->send()) {
