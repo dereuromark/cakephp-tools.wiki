@@ -72,7 +72,7 @@ Configure::write('Config.systemEmail', 'team@example.de');
 Configure::write('Config.adminName', 'dereuromark');
 Configure::write('Config.adminEmail', 'dereuromark@example.de');
 
-// I also set and use this for some Emails (but you need to use those manually)
+// I also set and use this for some Emails (optional - you need to use those manually)
 Configure::write('Config.noReplyName', 'dereuromark');
 Configure::write('Config.noReplyEmail', 'no-reply@example.de');
 
