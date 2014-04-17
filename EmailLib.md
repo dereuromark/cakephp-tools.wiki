@@ -4,11 +4,11 @@ It adds some more usefulness and makes debugging/testing easier.
 ### Goodies
 - Auto-set "from" as admin email (no need to do that in the code unless needs overwriting).
 - Enable easier attachment adding (and also from blob):
-  `addAttachment($file, $name = null, $fileInfo = array())`
-  `addBlobAttachment($content, $name, $mimeType = null, $fileInfo = array())`
+  * `addAttachment($file, $name = null, $fileInfo = array())`
+  * `addBlobAttachment($content, $name, $mimeType = null, $fileInfo = array())`
 - Enable embedded images in html mails:
-  `addEmbeddedAttachment($file, $name = null, $contentId = null, $options = array())`
-  `addEmbeddedBlobAttachment($content, $name, $mimeType = null, $contentId = null, $options = array())`
+  * `addEmbeddedAttachment($file, $name = null, $contentId = null, $options = array())`
+  * `addEmbeddedBlobAttachment($content, $name, $mimeType = null, $contentId = null, $options = array())`
 - Auto mimetype detection for attachments (inline or not).
 - Allow wrapLength to be adjusted: `wrapLength($length = null)`.
 - `Configure::read('Config.xMailer')` can modify the `x-mailer` header.
