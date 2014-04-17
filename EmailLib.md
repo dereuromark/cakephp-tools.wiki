@@ -35,7 +35,7 @@ class EmailConfig extends BaseEmailConfig {
 		'template' => 'custom',
 		'layout' => 'custom',
 		'transport' => 'Smtp',
-		'trace' => true, // Detailed trace log
+		'trace' => true, // Detailed trace log (including email content) for debugging
 		'log' => true // Report log entry
 	);
 
