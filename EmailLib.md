@@ -3,6 +3,7 @@ It adds some more usefulness and makes debugging/testing easier.
 
 ### Goodies
 - Auto-set "from" as admin email (no need to do that in the code unless needs overwriting).
+- Catches the exception and logs it away. This way most user land code can be kept simple as the try catch block is not needed. It will simply return boolean/success.
 - Enable easier attachment adding (and also from blob):
   * `addAttachment($file, $name = null, $fileInfo = array())`
   * `addBlobAttachment($content, $name, $mimeType = null, $fileInfo = array())`
@@ -81,6 +82,21 @@ Note that the name is optional whereas the email is necessary (for system and ad
 
 For `EmailLib::systemEmail()` messages "systemEmail" will sent to "adminEmail". For all others "systemEmail" will send to the actual addresses if debug mode is off - and `Configure::write('Email.live')` is true.
 
+### Usage
+```php
+// At the top of the file
+App::uses('EmailLib', 'Tools.Lib');
+
+// In your action / model method / shell command etc
+$this->Email = new EmailLib();
+$this->Email->to($user['User']['email'], $user['User']['email']);
+$this->Email->subject($subject);
+$this->Email->viewVars(compact('someVariable'));
+if (!$this->Email->send()) {
+	return false;
+}
+return true;
+```
 
 ### Tip: Sending mails in other's names
 If you plan on sending mails from user x (email xx) to user y (email yy) and you don't "own" the domain of email xx you will usually not be able to send it properly (it will easily be spam-flagged as you as the owner cannot be authenticated - a faked sender address is among the #1 signs for spam).
