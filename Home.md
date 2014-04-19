@@ -12,7 +12,7 @@ For others the documentation should be created in markdown here (feel free to pr
 - [Helpers](https://github.com/dereuromark/tools/wiki/Helpers)
 - [Ajax and respective Component/View classes](www.dereuromark.de/2014/01/09/ajax-and-cakephp/)
 - [Testing](https://github.com/dereuromark/tools/wiki/Testing)
-- [Schema less models and Tools plugin ContactForm](http://www.dereuromark.de/2011/12/15/tools-plugin-part-2-contact-form/)
+- [Schema less models and contact forms](http://www.dereuromark.de/2011/12/15/tools-plugin-part-2-contact-form/)
 - [Maximum power for your validation rules](http://www.dereuromark.de/2011/10/07/maximum-power-for-your-validation-rules/) and [Extended core validation rules](http://www.dereuromark.de/2010/07/19/extended-core-validation-rules/)
 - [Captchas](http://www.dereuromark.de/2010/08/09/how-to-implement-captchas-properly/)
 
@@ -20,6 +20,7 @@ For others the documentation should be created in markdown here (feel free to pr
 - [Flash messages](https://github.com/dereuromark/tools/wiki/Flash-messages)
 - [Tiny Auth role setup](https://github.com/dereuromark/tools/wiki/Tiny-Auth-Role-setup)
 - [Token](http://www.dereuromark.de/2010/06/25/tools-plugin-part1-codekey/)
+- [Qlogins](http://www.dereuromark.de/2012/02/08/qlogin-quicklogins-fur-cakephp/)
 - [Enums](http://www.dereuromark.de/2010/06/24/static-enums-or-semihardcoded-attributes/)
 - [EmailLib](https://github.com/dereuromark/tools/wiki/EmailLib)
 - [GooglLib](http://www.dereuromark.de/2012/07/14/cakephp-and-googl-url-shortener/)
