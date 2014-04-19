@@ -12,11 +12,17 @@ For others the documentation should be created in markdown here (feel free to pr
 - [Helpers](https://github.com/dereuromark/tools/wiki/Helpers)
 - [Ajax and respective Component/View classes](www.dereuromark.de/2014/01/09/ajax-and-cakephp/)
 - [Testing](https://github.com/dereuromark/tools/wiki/Testing)
+- [Schema less models and Tools plugin ContactForm](http://www.dereuromark.de/2011/12/15/tools-plugin-part-2-contact-form/)
+- [Maximum power for your validation rules](http://www.dereuromark.de/2011/10/07/maximum-power-for-your-validation-rules/) and [Extended core validation rules](http://www.dereuromark.de/2010/07/19/extended-core-validation-rules/)
+- [Captchas](http://www.dereuromark.de/2010/08/09/how-to-implement-captchas-properly/)
 
 #### Documentation for specific classes and features
 - [Flash messages](https://github.com/dereuromark/tools/wiki/Flash-messages)
 - [Tiny Auth role setup](https://github.com/dereuromark/tools/wiki/Tiny-Auth-Role-setup)
+- [Token](http://www.dereuromark.de/2010/06/25/tools-plugin-part1-codekey/)
+- [Enums](http://www.dereuromark.de/2010/06/24/static-enums-or-semihardcoded-attributes/)
 - [EmailLib](https://github.com/dereuromark/tools/wiki/EmailLib)
+- [GooglLib](http://www.dereuromark.de/2012/07/14/cakephp-and-googl-url-shortener/)
 - [Imap](https://github.com/dereuromark/tools/wiki/Imap)
 - [Model/Behavior/Geocoder](http://www.dereuromark.de/2012/06/12/geocoding-with-cakephp/)
 - [Model/Behavior/NamedScope](https://github.com/dereuromark/tools/wiki/Model-Behavior-NamedScope)
@@ -27,6 +33,12 @@ For others the documentation should be created in markdown here (feel free to pr
 - [Model/Behavior/NumberFormat](http://www.dereuromark.de/2012/12/09/localized-number-formats-for-forms/)
 - [Model/Behavior/Typographic](http://www.dereuromark.de/2012/08/12/typographic-behavior-and-typography-helper/)
 - [View/RssView](http://www.dereuromark.de/2013/10/03/rss-feeds-in-cakephp/)
+- [View/Helper/GoogleMapsV3](http://www.dereuromark.de/2010/12/21/googlemapsv3-cakephp-helper/)
+- [View/Helper/Tree](http://www.dereuromark.de/2013/02/17/cakephp-and-tree-structures/)
+- [View/Helper/Gravatar](http://www.dereuromark.de/2011/08/23/gravatar-cakephp-helper/)
+- [View/Helper/Flattr](http://www.dereuromark.de/2010/12/20/flattr-cakephp-1-3-helper/)
+- [Controller/Component/AutoLogin](http://www.dereuromark.de/2012/02/02/more-persistent-sessions-in-cake2-x/)
+- [Useful CakePHP shell scripts](http://www.dereuromark.de/2011/08/01/useful-cakephp-shell-scripts/)
 
 ### Extra
 Some extra information
