@@ -36,3 +36,5 @@ The configs_private.php then contains overwrites those keys that are not suppose
 ```php
 Configure::write('SomeWebservice.apiKey', 'xyz');
 ```
+
+Also see [cakephp-bootstrap-goodies](http://www.dereuromark.de/2010/06/21/cakephp-bootstrap-goodies/)
