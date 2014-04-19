@@ -10,7 +10,7 @@ For others the documentation should be created in markdown here (feel free to pr
 - [Overview of included fixes and migration tweaks](https://github.com/dereuromark/tools/wiki/Included-fixes-and-migration-tweaks)
 - [Bootstrap](https://github.com/dereuromark/tools/wiki/Bootstrap)
 - [Helpers](https://github.com/dereuromark/tools/wiki/Helpers)
-- [Ajax](www.dereuromark.de/2014/01/09/ajax-and-cakephp/)
+- [Ajax and respective Component/View classes](www.dereuromark.de/2014/01/09/ajax-and-cakephp/)
 - [Testing](https://github.com/dereuromark/tools/wiki/Testing)
 
 #### Documentation for specific classes and features
@@ -18,7 +18,14 @@ For others the documentation should be created in markdown here (feel free to pr
 - [Tiny Auth role setup](https://github.com/dereuromark/tools/wiki/Tiny-Auth-Role-setup)
 - [EmailLib](https://github.com/dereuromark/tools/wiki/EmailLib)
 - [Imap](https://github.com/dereuromark/tools/wiki/Imap)
+- [Model/Behavior/Geocoder](http://www.dereuromark.de/2012/06/12/geocoding-with-cakephp/)
 - [Model/Behavior/NamedScope](https://github.com/dereuromark/tools/wiki/Model-Behavior-NamedScope)
+- [Model/Behavior/Passwordable](http://www.dereuromark.de/2011/08/25/working-with-passwords-in-cakephp/)
+- [Model/Behavior/Bitmasked](http://www.dereuromark.de/2012/02/26/bitmasked-using-bitmasks-in-cakephp/)
+ [Model/Behavior/Confirmable and Model/Behavior/Jsonable](http://www.dereuromark.de/2011/07/05/introducing-two-cakephp-behaviors/)
+- [Model/Behavior/Reset and Model/Behavior/Hardable](http://www.dereuromark.de/2013/10/29/resetbehavior-and-hazardablebehavior/)
+- [Model/Behavior/NumberFormat](http://www.dereuromark.de/2012/12/09/localized-number-formats-for-forms/)
+- [Model/Behavior/Typographic](http://www.dereuromark.de/2012/08/12/typographic-behavior-and-typography-helper/)
 - [View/RssView](http://www.dereuromark.de/2013/10/03/rss-feeds-in-cakephp/)
 
 ### Extra
