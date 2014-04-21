@@ -49,3 +49,6 @@ You can filter the output, both in order and types:
 echo $this->Common->flash(array('warning', 'error'));
 ```
 In this case it would only output the warning and error messages, in this order (Usually the order is "error, warning, success, info").
+
+### References
+http://www.dereuromark.de/2014/04/21/cakephp-flash-messages-2-0/
