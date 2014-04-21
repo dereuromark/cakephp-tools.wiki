@@ -4,6 +4,12 @@ Using the Common component's flashMessage() you can have colorful (success, warn
 [sandbox/examples/messages](http://sandbox.dereuromark.de/sandbox/examples/messages)
 
 ### Flash messages
+Both Common Component and the Common Helper are added in the AppController:
+```php
+public $components = array(..., 'Tools.Common');
+public $helpers = array(..., 'Tools.Common');
+```
+
 ```php
 // Using Common component
 $this->Common->flashMessage('Yeah', 'success');
