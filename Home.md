@@ -15,7 +15,7 @@ For others the documentation should be created in markdown here (feel free to pr
 - [Schema less models and contact forms](http://www.dereuromark.de/2011/12/15/tools-plugin-part-2-contact-form/)
 - [Maximum power for your validation rules](http://www.dereuromark.de/2011/10/07/maximum-power-for-your-validation-rules/) and [Extended core validation rules](http://www.dereuromark.de/2010/07/19/extended-core-validation-rules/)
 - [Captchas](http://www.dereuromark.de/2010/08/09/how-to-implement-captchas-properly/)
-
+- [Sending templated emails with CSS and inline images ](https://github.com/dereuromark/tools/wiki/Sending-templated-emails-with-CSS-and-inline-images)
 #### Documentation for specific classes and features
 - [Flash messages](https://github.com/dereuromark/tools/wiki/Flash-messages)
 - [Tiny Auth role setup](https://github.com/dereuromark/tools/wiki/Tiny-Auth-Role-setup)
