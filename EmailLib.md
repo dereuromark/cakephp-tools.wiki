@@ -5,12 +5,12 @@ It adds some more usefulness and makes debugging/testing easier.
 - Auto-set "from" as admin email (no need to do that in the code unless needs overwriting).
 - Catches the exception and logs it away. This way most user land code can be kept simple as the try catch block is not needed. It will simply return boolean/success.
 - Enable easier attachment adding (and also from blob):
-  * Can work with foreign images (different domains and alike)
   * `addAttachment($file, $name = null, $fileInfo = array())`
   * `addBlobAttachment($content, $name, $mimeType = null, $fileInfo = array())`
 - Enable embedded images in html mails:
   * `addEmbeddedAttachment($file, $name = null, $contentId = null, $options = array())`
   * `addEmbeddedBlobAttachment($content, $name, $mimeType = null, $contentId = null, $options = array())`
+- Can work with foreign attachments/images (different domains and alike)
 - Auto mimetype detection for attachments (inline or not).
 - Allow wrapLength to be adjusted: `wrapLength($length = null)`.
 - `Configure::read('Config.xMailer')` can modify the `x-mailer` header.
