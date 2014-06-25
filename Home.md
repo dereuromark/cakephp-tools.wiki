@@ -8,6 +8,7 @@ For others the documentation should be created in markdown here (feel free to pr
 
 #### Generic documentation
 - [Overview of included fixes and migration tweaks](https://github.com/dereuromark/tools/wiki/Included-fixes-and-migration-tweaks)
+- [Core overwrite](https://github.com/dereuromark/tools/wiki/Core-overwrites)
 - [Bootstrap](https://github.com/dereuromark/tools/wiki/Bootstrap)
 - [Helpers](https://github.com/dereuromark/tools/wiki/Helpers)
 - [Ajax and respective Component/View classes](www.dereuromark.de/2014/01/09/ajax-and-cakephp/)
