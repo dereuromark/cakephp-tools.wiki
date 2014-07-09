@@ -77,7 +77,7 @@ CakeSession::write('Auth.User', array(
 Don't forget to `CakeSession::delete('Auth.User');` afterwards to avoid it affecting other tests.
 It is also a good practice then to use this to clear the session prior to any test using setUp().
 
-For testing AJAX controller actions, you need to set the right $_ENV keys (We are not using $_SERVER):
+For testing AJAX controller actions, you need to set the right $_ENV keys ($_SERVER would also work):
 ```php
 $_ENV['HTTP_X_REQUESTED_WITH'] = 'XMLHttpRequest';
 $url = Router::url(array('controller' => 'posts', 'action' => 'update', 'ext' => 'json', '?' => array('value' => 2)));
