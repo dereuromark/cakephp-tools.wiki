@@ -52,7 +52,7 @@ use League\Csv\Filter\TranscodeFilter;
 stream_filter_register(TranscodeFilter::FILTER_NAME."*", "League\Csv\Filter\TranscodeFilter");
 $Reader = new Reader(/path/to/file); // Must be a file string in this case
 $Reader->setDelimiter(';');
-$Reader->appendStreamFilter(TranscodeFilter::FILTER_NAME."iso-8859-1:utf-8");
+$Reader->appendStreamFilter(TranscodeFilter::FILTER_NAME . "iso-8859-1:utf-8");
 $Reader->appendStreamFilter('string.toupper');
 
 $result = $Reader
