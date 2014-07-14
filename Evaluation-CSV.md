@@ -14,3 +14,57 @@ I evaluated:
 
 And went with the first one.
 I mainly liked the idea of filtering.
+
+### Installation
+
+```
+"require": {
+	"league/csv": "5.*"
+}
+```
+
+Optional, to use my current fork:
+```
+"repositories" : [{
+	"type" : "vcs",
+	"url" : "https://github.com/dereuromark/csv"
+}
+```
+
+### Usage
+Simple example:
+```php
+use League\Csv\Reader;
+
+$Reader = new Reader(/path/to/file);
+$Reader->setDelimiter(';');
+
+$result = $Reader
+	->setLimit(20) // We just want the first 20 results
+	->fetchAll();
+```
+
+Advanced example:
+```php
+use League\Csv\Reader;
+use League\Csv\Filter\TranscodeFilter;
+
+stream_filter_register(TranscodeFilter::FILTER_NAME."*", "League\Csv\Filter\TranscodeFilter");
+$Reader = new Reader(/path/to/file); // Must be a file string in this case
+$Reader->setDelimiter(';');
+$Reader->appendStreamFilter(TranscodeFilter::FILTER_NAME."iso-8859-1:utf-8");
+$Reader->appendStreamFilter('string.toupper');
+
+$result = $Reader
+	->addFilter(function ($row, $index) {
+		return $index > 0; //we don't take into account the header
+	})
+	->addFilter(function ($row) {
+		return isset($row[1], $row[2], $row[3]); //we make sure the data are present
+	})
+	->addFilter(function ($row) {
+		return $row[2] === 'F'; //we are only interested in girl firstname
+	})
+	->setLimit(20) // We just want the first 20 results
+	->fetchAll();
+```
