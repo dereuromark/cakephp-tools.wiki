@@ -40,7 +40,7 @@ Simple example:
 ```php
 use League\Csv\Reader;
 
-$Reader = new Reader(/path/to/file);
+$Reader = new Reader('/path/to/file.csv');
 $Reader->setDelimiter(';');
 
 $result = $Reader
@@ -54,7 +54,7 @@ use League\Csv\Reader;
 use League\Csv\Filter\TranscodeFilter;
 
 stream_filter_register(TranscodeFilter::FILTER_NAME."*", "League\Csv\Filter\TranscodeFilter");
-$Reader = new Reader(/path/to/file); // Must be a file string in this case
+$Reader = new Reader('/path/to/file.csv'); // Must be a file string in this case
 $Reader->setDelimiter(';');
 $Reader->appendStreamFilter(TranscodeFilter::FILTER_NAME . "iso-8859-1:utf-8");
 $Reader->appendStreamFilter('string.toupper');
