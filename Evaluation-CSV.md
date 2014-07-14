@@ -25,6 +25,9 @@ I mainly liked the idea of filtering.
 
 Optional, to use my current fork:
 ```
+"require": {
+	"league/csv": "dev-develop"
+},
 "repositories" : [{
 	"type" : "vcs",
 	"url" : "https://github.com/dereuromark/csv"
