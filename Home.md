@@ -1,34 +1,34 @@
-For basic installation instructions please see the [README.md](https://github.com/dereuromark/tools/blob/master/README.md).
+For basic installation instructions please see the [README.md](https://github.com/dereuromark/cakephp-tools/blob/master/README.md).
 
 ### Documentation
 Most code has inline documentation or a `@link` or `@see` tag referencing the documentation (e.g. in my Blog).
-For details on some see [this](https://github.com/dereuromark/tools/blob/master/USAGE.md).
+For details on some see [this](https://github.com/dereuromark/cakephp-tools/blob/master/USAGE.md).
 
 For others the documentation should be created in markdown here (feel free to provide me with missing docs).
 
 #### Generic documentation
-- [Overview of included fixes and migration tweaks](https://github.com/dereuromark/tools/wiki/Included-fixes-and-migration-tweaks)
-- [Core overwrite](https://github.com/dereuromark/tools/wiki/Core-overwrites)
-- [Bootstrap](https://github.com/dereuromark/tools/wiki/Bootstrap)
-- [Helpers](https://github.com/dereuromark/tools/wiki/Helpers)
+- [Overview of included fixes and migration tweaks](https://github.com/dereuromark/cakephp-tools/wiki/Included-fixes-and-migration-tweaks)
+- [Core overwrite](https://github.com/dereuromark/cakephp-tools/wiki/Core-overwrites)
+- [Bootstrap](https://github.com/dereuromark/cakephp-tools/wiki/Bootstrap)
+- [Helpers](https://github.com/dereuromark/cakephp-tools/wiki/Helpers)
 - [Ajax and respective Component/View classes](www.dereuromark.de/2014/01/09/ajax-and-cakephp/)
-- [Testing](https://github.com/dereuromark/tools/wiki/Testing)
+- [Testing](https://github.com/dereuromark/cakephp-tools/wiki/Testing)
 - [Schema less models and contact forms](http://www.dereuromark.de/2011/12/15/tools-plugin-part-2-contact-form/)
 - [Maximum power for your validation rules](http://www.dereuromark.de/2011/10/07/maximum-power-for-your-validation-rules/) and [Extended core validation rules](http://www.dereuromark.de/2010/07/19/extended-core-validation-rules/)
 - [Captchas](http://www.dereuromark.de/2010/08/09/how-to-implement-captchas-properly/)
-- [Sending templated emails with CSS and inline images ](https://github.com/dereuromark/tools/wiki/Sending-templated-emails-with-CSS-and-inline-images)
+- [Sending templated emails with CSS and inline images ](https://github.com/dereuromark/cakephp-tools/wiki/Sending-templated-emails-with-CSS-and-inline-images)
 
 #### Documentation for specific classes and features
-- [Flash messages](https://github.com/dereuromark/tools/wiki/Flash-messages)
-- [Tiny Auth role setup](https://github.com/dereuromark/tools/wiki/Tiny-Auth-Role-setup)
+- [Flash messages](https://github.com/dereuromark/cakephp-tools/wiki/Flash-messages)
+- [Tiny Auth role setup](https://github.com/dereuromark/cakephp-tools/wiki/Tiny-Auth-Role-setup)
 - [Token](http://www.dereuromark.de/2010/06/25/tools-plugin-part1-codekey/)
 - [Qlogins](http://www.dereuromark.de/2012/02/08/qlogin-quicklogins-fur-cakephp/)
 - [Enums](http://www.dereuromark.de/2010/06/24/static-enums-or-semihardcoded-attributes/)
-- [EmailLib](https://github.com/dereuromark/tools/wiki/EmailLib)
+- [EmailLib](https://github.com/dereuromark/cakephp-tools/wiki/EmailLib)
 - [GooglLib](http://www.dereuromark.de/2012/07/14/cakephp-and-googl-url-shortener/)
-- [Imap](https://github.com/dereuromark/tools/wiki/Imap)
+- [Imap](https://github.com/dereuromark/cakephp-tools/wiki/Imap)
 - [Model/Behavior/Geocoder](http://www.dereuromark.de/2012/06/12/geocoding-with-cakephp/)
-- [Model/Behavior/NamedScope](https://github.com/dereuromark/tools/wiki/Model-Behavior-NamedScope)
+- [Model/Behavior/NamedScope](https://github.com/dereuromark/cakephp-tools/wiki/Model-Behavior-NamedScope)
 - [Model/Behavior/Passwordable](http://www.dereuromark.de/2011/08/25/working-with-passwords-in-cakephp/)
 - [Model/Behavior/Bitmasked](http://www.dereuromark.de/2012/02/26/bitmasked-using-bitmasks-in-cakephp/)
 - [Model/Behavior/Confirmable and Model/Behavior/Jsonable](http://www.dereuromark.de/2011/07/05/introducing-two-cakephp-behaviors/)
@@ -45,11 +45,11 @@ For others the documentation should be created in markdown here (feel free to pr
 
 
 ### Evaluation
-- [CSV](https://github.com/dereuromark/tools/wiki/Evaluation-CSV)
+- [CSV](https://github.com/dereuromark/cakephp-tools/wiki/Evaluation-CSV)
 
 ### Extra
 Some extra information
-- [TODOs](https://github.com/dereuromark/tools/wiki/TODOs)
-- [CakePHP Code Snippets for 2.x](https://github.com/dereuromark/tools/wiki/CakePHP2.x-Snippets)
+- [TODOs](https://github.com/dereuromark/cakephp-tools/wiki/TODOs)
+- [CakePHP Code Snippets for 2.x](https://github.com/dereuromark/cakephp-tools/wiki/CakePHP2.x-Snippets)
 - For live code examples to most of the functionality see the [Sandbox](sandbox.dereuromark.de).
 - And on [dereuromark.de](http://www.dereuromark.de) you will also find a lot of CakePHP specific topics, tips an tricks.
