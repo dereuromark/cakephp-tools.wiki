@@ -32,7 +32,7 @@ For others the documentation should be created in markdown here (feel free to pr
 - [Model/Behavior/Passwordable](http://www.dereuromark.de/2011/08/25/working-with-passwords-in-cakephp/)
 - [Model/Behavior/Bitmasked](http://www.dereuromark.de/2012/02/26/bitmasked-using-bitmasks-in-cakephp/)
 - [Model/Behavior/Confirmable and Model/Behavior/Jsonable](http://www.dereuromark.de/2011/07/05/introducing-two-cakephp-behaviors/)
-- [Model/Behavior/Reset and Model/Behavior/Hardable](http://www.dereuromark.de/2013/10/29/resetbehavior-and-hazardablebehavior/)
+- [Model/Behavior/Reset and Model/Behavior/Hazardable](http://www.dereuromark.de/2013/10/29/resetbehavior-and-hazardablebehavior/)
 - [Model/Behavior/NumberFormat](http://www.dereuromark.de/2012/12/09/localized-number-formats-for-forms/)
 - [Model/Behavior/Typographic](http://www.dereuromark.de/2012/08/12/typographic-behavior-and-typography-helper/)
 - [View/RssView](http://www.dereuromark.de/2013/10/03/rss-feeds-in-cakephp/)
