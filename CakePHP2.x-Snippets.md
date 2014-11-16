@@ -1,5 +1,7 @@
 Useful snippets for CakePHP 2.x
 
+## Code
+
 ### Routing pages to root level `/my-page-slug` and I18n
 Assuming you are using the default 2.x PagesController - in `Config/routes.php`:
 ```php
@@ -57,3 +59,21 @@ public function afterFind($results, $primary = false) {
 	return $results;
 }
 ```
+
+## Other
+
+### Running Tests & Coverage
+
+- Running Tests without coverage outputs
+
+  `.\Console\cake test app All --stderr`
+
+- Running Tests with coverage outputs
+
+  `.\Console\cake test app All --stderr --log-junit tmp/coverage/unitreport.xml --coverage-html tmp/coverage --coverage-clover tmp/coverage/coverage.xml`
+
+To see results, you can run from app\site\tmp\coverage\index.html
+
+For CakePHP 3 it would probably be
+
+    `.\phpunit --log-junit tmp/coverage/unitreport.xml --coverage-html tmp/coverage --coverage-clover tmp/coverage/coverage.xml`
