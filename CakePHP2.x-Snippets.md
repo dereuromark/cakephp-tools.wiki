@@ -76,4 +76,4 @@ To see results, you can run from app\site\tmp\coverage\index.html
 
 For CakePHP 3 it would probably be
 
-    `.\phpunit --log-junit tmp/coverage/unitreport.xml --coverage-html tmp/coverage --coverage-clover tmp/coverage/coverage.xml`
+`.\phpunit --log-junit tmp/coverage/unitreport.xml --coverage-html tmp/coverage --coverage-clover tmp/coverage/coverage.xml`
