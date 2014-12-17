@@ -100,7 +100,7 @@ class PwdShellTest extends MyCakeTestCase {
 		parent::setUp();
 
 		$output = new TestConsoleOutput();
-		$error = $this->getMock('ConsoleOutput', array(), array(), '', false);
+		$error = new TestConsoleOutput();
 		$input = $this->getMock('ConsoleInput', array(), array(), '', false);
 
 		$this->PwdShell = new PwdShell($output, $error, $input);
