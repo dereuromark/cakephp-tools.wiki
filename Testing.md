@@ -87,6 +87,37 @@ $options = array(
 $result = $this->testAction($url, $options);
 ```
 
+#### Using IntegrationTestCase
+When planning to upgrade 2.x apps to 3.x in the future, it is wise to look what will be ahead and act accordingly.
+The ControllerTestCase will be removed, and as such I backported the new IntegrationTestCase with basic functionality.
+
+You can already use it for simple tests and save yourself more upgrading work later then:
+```php
+public function testAdminAdd() {
+	$url = array('admin' => true, 'controller' => 'users', 'action' => 'add');
+	$this->get($url);
+	$this->assertResponseOk();
+	$this->assertNoRedirect();
+}
+```
+And testing the POST:
+```php
+public function testAdminAddPost() {
+	$url = array('admin' => true, 'controller' => 'users', 'action' => 'add');
+	
+	$data = array(
+		'User' => array(
+			'name' => 'test'
+		)
+	);
+	$result = $this->post($url, $data);
+	
+	$url = array('admin' => true, 'controller' => 'users', 'action' => 'index');
+	$this->assertResponseOk();
+	$this->assertRedirect($url);
+}
+```
+
 ### Testing Shells
 In 2.x you would need to mock all three Console classes (Output, In, Out).
 I use [TestConsoleOutput](https://github.com/dereuromark/tools/blob/master/TestSuite/TestConsoleOutput.php) for the first, though, so I need to only mock the other two.
