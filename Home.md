@@ -1,8 +1,13 @@
+## 3.x
+The documentation is completely inside the plugin: `ROOT/docs`.
+
+It was not really possible to keep different versions of documentation in the wiki, and as such, this wiki is deprecated as resource for 3.0+.
+
+## 2.x
 For basic installation instructions please see the [README.md](https://github.com/dereuromark/cakephp-tools/blob/master/README.md).
 
 ### Documentation
 Most code has inline documentation or a `@link` or `@see` tag referencing the documentation (e.g. in my Blog).
-For details on some see [this](https://github.com/dereuromark/cakephp-tools/blob/master/USAGE.md).
 
 For others the documentation should be created in markdown here (feel free to provide me with missing docs).
 
