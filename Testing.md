@@ -201,6 +201,21 @@ if (!$this->isDebug()) {
 $result = $Foo->bar();
 ```
 
+### Testing with Debug Output
+A similar thing with debug output in general could be achieved using `-v` or `-vv`:
+```php
+// Just an idea
+if (!$this->isVerbose()) {
+	debug($data);
+}
+```
+But I like to use that internally via `$this->debug()` from the MyCakeTestCase:
+```
+$this->debug($data);
+```
+It will not show by default, but once you apply one of the above verbose flags, you will see the output on the screen.
+
+
 ### Test Coverage
 If you want to generate a HTML overview of all your locale test coverage:
 ```
