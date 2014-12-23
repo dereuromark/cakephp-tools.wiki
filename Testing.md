@@ -181,6 +181,25 @@ In some cases it might also be necessary to pass a Controller or even a request 
 $this->SomeHelper = new SomeHelper(new View(new Controller(new CakeRequest(null, false))));
 ```		
 
+### Testing APIs
+I often just tested APIs directly in the past, not mocking them, but passing in username/key/token and directly asserting the results. This is bad in several ways for CI:
+
+- You often get timeouts or connection errors when running multiple tests using travis and CO
+- You make a lot of unnecessary API requests via testing
+
+But then again I would not want to totally mock out everything, as that would mean I don't know when the "non-test environment" breaks due to changes in their API.
+I had to find a DRY (Don't Repeat Yourself) approach. And I did, using `--debug` flag of PHPUnit.
+When applied it will make the live requests (run only locally), and by default it will mock out that part for CI.
+A quick way of changing test vs live testing for a single test run and asserting all still goes well in reality.
+```php
+// Inside a test case I can use the MyCakeTestCase::isDebug() helper
+if (!$this->isDebug()) {
+	$Foo = $this->getMock('Foo', ...);
+} else {
+	$Foo= new Foo();
+}
+$result = $Foo->bar();
+```
 
 ### Test Coverage
 If you want to generate a HTML overview of all your locale test coverage:
