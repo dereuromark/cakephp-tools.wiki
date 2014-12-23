@@ -205,7 +205,7 @@ $result = $Foo->bar();
 A similar thing with debug output in general could be achieved using `-v` or `-vv`:
 ```php
 // Just an idea
-if (!$this->isVerbose()) {
+if ($this->isVerbose()) {
 	debug($data);
 }
 ```
