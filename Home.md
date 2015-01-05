@@ -25,7 +25,7 @@ For others the documentation should be created in markdown here (feel free to pr
 
 #### Documentation for specific classes and features
 - [Flash messages](https://github.com/dereuromark/cakephp-tools/wiki/Flash-messages)
-- [Tiny Auth role based user authentication](https://github.com/dereuromark/cakephp-tools/docs/TinyAuth/TinyAuth.md) and [Tiny Auth role setup](https://github.com/dereuromark/cakephp-tools/docs/TinyAuth/TinyAuth-Role-Setup.md)
+- [Tiny Auth role based user authentication](https://github.com/dereuromark/cakephp-tools/blob/master/docs/TinyAuth/TinyAuth.md) and [Tiny Auth role setup](https://github.com/dereuromark/cakephp-tools/blob/master/docs/TinyAuth/TinyAuth-Role-Setup.md)
 - [Token](http://www.dereuromark.de/2010/06/25/tools-plugin-part1-codekey/)
 - [Qlogins](http://www.dereuromark.de/2012/02/08/qlogin-quicklogins-fur-cakephp/)
 - [Enums](http://www.dereuromark.de/2010/06/24/static-enums-or-semihardcoded-attributes/)
