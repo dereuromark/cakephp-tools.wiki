@@ -1,6 +1,8 @@
 The EmailLib extends the CakeEmail class and acts as a more intelligent wrapper class.
 It adds some more usefulness and makes debugging/testing easier.
 
+See [introducing-the-emaillib](http://www.dereuromark.de/2012/03/30/introducing-the-emaillib/).
+
 ### Goodies
 - Auto-set "from" as admin email (no need to do that in the code unless needs overwriting).
 - Catches the exception and logs it away. This way most user land code can be kept simple as the try catch block is not needed. It will simply return boolean/success.
