@@ -27,7 +27,7 @@ $this->Flash->success('Yeah');
 Use this instead of the default code in your layout ctps:
 ```php
 // Using Tools.Flash helper
-echo $this->Flash->render();
+echo $this->Flash->flash();
 ```
 
 And don't forget to style your flash messages, e.g.:
