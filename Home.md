@@ -16,7 +16,7 @@ For others the documentation should be created in markdown here (feel free to pr
 - [Core overwrite](https://github.com/dereuromark/cakephp-tools/wiki/Core-overwrites)
 - [Bootstrap](https://github.com/dereuromark/cakephp-tools/wiki/Bootstrap)
 - [Helpers](https://github.com/dereuromark/cakephp-tools/wiki/Helpers)
-- [Ajax and respective Component/View classes](www.dereuromark.de/2014/01/09/ajax-and-cakephp/)
+- [Ajax and respective Component/View classes](http://www.dereuromark.de/2014/01/09/ajax-and-cakephp/)
 - [Testing](https://github.com/dereuromark/cakephp-tools/wiki/Testing)
 - [Schema less models and contact forms](http://www.dereuromark.de/2011/12/15/tools-plugin-part-2-contact-form/)
 - [Maximum power for your validation rules](http://www.dereuromark.de/2011/10/07/maximum-power-for-your-validation-rules/) and [Extended core validation rules](http://www.dereuromark.de/2010/07/19/extended-core-validation-rules/)
