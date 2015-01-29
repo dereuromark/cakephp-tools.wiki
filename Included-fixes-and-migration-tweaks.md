@@ -22,6 +22,7 @@ It also provides some bugfixes and migration help regarding major version jumps 
 		'renderer' => 'Tools.MyExceptionRenderer',
 		'log' => true
 	));
+	```
 
 ### Useful adjustments via Shim plugin
 
@@ -38,6 +39,7 @@ It also provides some bugfixes and migration help regarding major version jumps 
     ```php
     App::uses('MyControllerTestCase', 'Tools.TestSuite');
     class UsersControllerTest extends MyControllerTestCase {}
+    ```
 
 * MyModel::get() replaces any Model::read() call and is as close to the 3.x method as possible (which will also be Table::get():
 
