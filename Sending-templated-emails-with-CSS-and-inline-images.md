@@ -36,3 +36,7 @@ class EmailProcessingHelper extends AppHelper {
 
 }
 ```
+Then add your helper to the Email object:
+```php
+$this->Email->helpers(array_merge($this->helpers, ['EmailProcessing' => ['email' => $this->Email]]));
+```
