@@ -1,5 +1,8 @@
 Using the Common component's flashMessage() you can have colorful (success, warning, error, ...) flash messages. They also can stack up (multiple messages per type). This way no message is lost when redirecting twice etc.
 
+## DEPRECATED
+Use [Flash plugin](https://github.com/dereuromark/cakephp-flash).
+
 ### Demo
 [sandbox/examples/messages](http://sandbox.dereuromark.de/sandbox/examples/messages)
 
