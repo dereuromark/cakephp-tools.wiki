@@ -1,3 +1,5 @@
+-- CakePHP 2.x --
+
 The EmailLib extends the CakeEmail class and acts as a more intelligent wrapper class.
 It adds some more usefulness and makes debugging/testing easier.
 
