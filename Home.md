@@ -54,7 +54,6 @@ For others the documentation should be created in markdown here (feel free to pr
 
 ### Extra
 Some extra information
-- [TODOs](https://github.com/dereuromark/cakephp-tools/wiki/TODOs)
 - [CakePHP Code Snippets for 2.x](https://github.com/dereuromark/cakephp-tools/wiki/CakePHP2.x-Snippets)
 - For live code examples to most of the functionality see the [Sandbox](http://sandbox.dereuromark.de).
 - And on [dereuromark.de](http://www.dereuromark.de) you will also find a lot of CakePHP specific topics, tips an tricks.
