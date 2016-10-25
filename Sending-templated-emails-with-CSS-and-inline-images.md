@@ -1,7 +1,7 @@
 **For CakePHP 2.x**
 
 When sending templated HTML emails, your layout.ctp or template.ctp contains usually a few images.
-Those you should transform into inline attachements.
+Those you should transform into inline attachments.
 You should also try to avoid inline CSS for creating templates, as this is hard to maintain.
 CSS should be transformed into inline CSS upon sending.
 Both tasks can be done using a helper and its afterLayout() callback via CakeEmail class.
