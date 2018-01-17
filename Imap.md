@@ -1,3 +1,7 @@
+3.x:
+todo (same class name, though)
+
+2.x:
 A small example script to read mails via IMAP/POP:
 
 	App::uses('ImapLib', 'Tools.Lib');
