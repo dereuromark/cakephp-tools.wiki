@@ -42,3 +42,5 @@ Then add your helper to the Email object:
 ```php
 $this->Email->helpers(array_merge($this->helpers, ['EmailProcessing' => ['email' => $this->Email]]));
 ```
+
+See detailed article: https://www.dereuromark.de/2016/10/26/templated-emails-in-cakephp/
