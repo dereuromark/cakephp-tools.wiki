@@ -1,6 +1,6 @@
 ## CakePHP version map
 
-| Tools plugin | CakePHP core | ~PHP |
+| Tools plugin | CakePHP core | PHP min |
 |---|---|---|
 |0.x|2.x|PHP 5.4|
 |1.x|3.x|PHP 5.6|
